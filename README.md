@@ -1,0 +1,2 @@
+# Using-Artificial-Intelligence-to-Detect-and-Reduce-Public-Waste-and-Littering-in-Urban-Areas
+This project is an AI-powered smart waste management system designed to detect public waste and litter in urban environments. The system uses Artificial Intelligence and Computer Vision to analyze images or live video captured by cameras and automatically identify litter such as plastic bottles, paper, food wrappers, and other waste materials.
